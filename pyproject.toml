@@ -9,6 +9,10 @@ dependencies = [
     "pytest",
     "black",
     "ruff",
+    "numpy",
+    "plotly",
+    "jupyter",
+    "ipykernel",
 ]
 
 # Development dependencies (only needed when building the software)
